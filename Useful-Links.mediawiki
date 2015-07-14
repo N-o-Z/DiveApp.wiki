@@ -1,4 +1,4 @@
-* Android Development - Best Practices: [Link](https://github.com/futurice/android-best-practices) 
+* Android Development - Best Practices: [https://github.com/futurice/android-best-practices Link] 
 * GitHub:
 ** Git Explained: [http://www.slideshare.net/thillerson/git-for-android-developers Link]
 ** Team Collaboration With GitHub: [http://code.tutsplus.com/articles/team-collaboration-with-github--net-29876 Link]

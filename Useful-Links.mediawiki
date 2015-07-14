@@ -1,7 +1,7 @@
-* Android Development - Best Practices: [https://github.com/futurice/android-best-practices Link] 
+* [https://github.com/futurice/android-best-practices Android Development - Best Practices] 
 * GitHub:
-** Git Explained: [http://www.slideshare.net/thillerson/git-for-android-developers Link]
-** Team Collaboration With GitHub: [http://code.tutsplus.com/articles/team-collaboration-with-github--net-29876 Link]
+** [http://www.slideshare.net/thillerson/git-for-android-developers Git Explained]
+** [http://code.tutsplus.com/articles/team-collaboration-with-github--net-29876 Team Collaboration With GitHub]
 * SQLite:
-** SQLite Database With Multiple Tables: [http://www.androidhive.info/2013/09/android-sqlite-database-with-multiple-tables/ Link]
-** SQLite Result Codes: [https://www.sqlite.org/rescode.html#misuse Link]
+** [http://www.androidhive.info/2013/09/android-sqlite-database-with-multiple-tables/  SQLite Database With Multiple Tables]
+** [https://www.sqlite.org/rescode.html#misuse SQLite Result Codes]
